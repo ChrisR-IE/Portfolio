@@ -1,0 +1,14 @@
+# SYNTHETIC DECOY CONFIGURATION FILE (CANARY DATA ONLY)
+# No real credentials, endpoints, or production values exist in this file.
+environment: staging-canary
+service:
+  name: telemetry-collector-decoy
+  port: 8443
+database:
+  host: db-canary.internal.example
+  port: 5432
+  user: canary_readonly
+  password_ref: SYNTHETIC-CANARY-CRED-0001
+storage:
+  bucket: synthetic-canary-archive-example
+  canary_token_id: CANARY-CFG-9042

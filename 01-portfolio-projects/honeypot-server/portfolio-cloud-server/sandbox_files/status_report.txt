@@ -1,0 +1,9 @@
+SYSTEM STATUS REPORT (SYNTHETIC SAMPLE DATA)
+============================================
+Report Period: Q4 Synthetic Benchmark
+Node Group: ec2-monitor-node-01
+Uptime: 99.98%
+Active Health Checks: PASS
+Pending Patches: 0
+
+Note: This report contains 100% synthetic data for monitoring tests.

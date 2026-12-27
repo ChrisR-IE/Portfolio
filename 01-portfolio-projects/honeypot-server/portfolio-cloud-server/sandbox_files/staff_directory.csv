@@ -1,0 +1,5 @@
+employee_id,full_name,department,email,office_ext
+EMP-1001,Alice Vance,Security Operations,alice.vance@corp.example,4101
+EMP-1002,Marcus Chen,Cloud Infrastructure,marcus.chen@corp.example,4102
+EMP-1003,Priya Nair,Incident Response,priya.nair@corp.example,4103
+EMP-1004,David Ortiz,Compliance Audit,david.ortiz@corp.example,4104

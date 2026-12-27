@@ -1,0 +1,8 @@
+PUBLIC SERVICE NOTICE (SYNTHETIC SAMPLE DATA)
+=============================================
+Service: Regional Telemetry Gateway (Demo Environment)
+Notice ID: PUB-2026-001
+Status: Scheduled maintenance window every Sunday 02:00-03:00 UTC.
+
+All content in this file is synthetic placeholder data generated for
+security monitoring and SIEM logging demonstrations.
